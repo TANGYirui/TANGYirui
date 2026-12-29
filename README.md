@@ -1,11 +1,11 @@
 ## Hi, I'm Yirui Tang (唐艺睿) 👋
 
 
-📌 Currently I am a Research Assistant (RA) at HKUST, department of ISOM.
+📌 Currently I am a Research Assistant (RA) at HKUST, department of ISOM guide by Prof. Kar Yan Tam.
 
 🎓 MSc Student in Data-driven Modeling, HKUST  
 🎓 BSc in Economic Statistics, Northeast Forestry University  
-🔬 Research Assistant at USTC & Beijing Normal University (Zhuhai)
+🔬 Research Assistant at USTC & Beijing Normal University (Zhuhai) with Prof. Yang Wenmian and Prof. Jia Weijia
 
 ---
 
