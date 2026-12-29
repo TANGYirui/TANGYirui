@@ -13,6 +13,7 @@
 - Spatiotemporal Modeling
 - LLM Reasoning 
 - FinTech & AI
+- 
 Recently, we are working on evaluating AI exposure for HK job market.
 ---
 
